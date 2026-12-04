@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T17:59:16.640Z",
+  "updatedAt": "2026-12-04T18:02:03.277Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -31,8 +31,8 @@
     "lanc.3": true,
     "videos.0": true,
     "videos.1": true,
-    "videos.2": true,
-    "videos.3": true,
+    "videos.2": false,
+    "videos.3": false,
     "brand.0": true,
     "brand.1": false,
     "brand.2": true,
@@ -55,7 +55,7 @@
     "brandkit.0": true,
     "diacliente3dbgg.0": true,
     "diacliente3dbgg.1": true,
-    "diacliente3dbgg.2": true,
+    "diacliente3dbgg.2": false,
     "feriasfabrine.0": false,
     "feriasfabrine.1": false,
     "feriasfabrine.2": false,
@@ -84,63 +84,58 @@
       "text": "Nova central de ajude Hotmobile & Meta",
       "dueDate": "2026-08-10",
       "list": "pending",
+      "done": false,
+      "createdAt": "2026-08-10T12:29:45.477Z"
+    },
+    {
+      "id": "mv827460nwtau",
+      "text": "Agendamento dos post",
+      "dueDate": "2026-10-14",
+      "list": "today",
       "done": true,
-      "createdAt": "2026-08-10T12:29:45.477Z",
-      "completedAt": "2026-12-04T17:55:19.577Z"
+      "createdAt": "2026-10-14T12:01:23.160Z",
+      "completedAt": "2026-10-23T18:52:45.142Z"
+    },
+    {
+      "id": "mv8278ze0plaw",
+      "text": "Rotinas",
+      "dueDate": "2026-10-14",
+      "list": "today",
+      "done": true,
+      "createdAt": "2026-10-14T12:01:29.402Z",
+      "completedAt": "2026-10-23T18:52:47.282Z"
+    },
+    {
+      "id": "mv8h594b884qo",
+      "text": "Chamados da Raissa - Missão SDR - entrega da apresentação completa e certificado com previsão de entrega dia 15/10",
+      "dueDate": "2026-10-14",
+      "list": "progress",
+      "done": true,
+      "createdAt": "2026-10-14T18:59:50.508Z",
+      "completedAt": "2026-10-15T19:23:29.597Z"
     },
     {
       "id": "mvf7yn1x1g5ok",
       "text": "Envio do card do Outubro Rosa no grupo da EG Construções, aguardando aprovação para publicação.",
       "dueDate": "2026-10-15",
       "list": "progress",
-      "done": true,
+      "done": false,
       "createdAt": "2026-10-19T12:17:08.661Z",
-      "completedAt": "2026-11-24T14:22:53.571Z"
+      "startedAt": "2026-10-19T12:17:16.447Z"
     },
     {
-      "id": "mvqtnkuvq0rdc",
-      "text": "Postar o vídeo e foto da imersão do SDR",
-      "dueDate": "2026-10-27",
+      "id": "mvlbv53e15k77",
+      "text": "Pendente HOTMENU - Conferir link da bio. - Configurar os disparos. - Confirmar saldo e programação do vídeo. - Caique finalizar e validar o pagamento. - Confirmar nome e configuração do ag",
+      "dueDate": "2026-10-21",
       "list": "pending",
-      "done": true,
-      "createdAt": "2026-10-27T15:09:52.087Z",
-      "completedAt": "2026-11-24T14:39:20.789Z"
-    },
-    {
-      "id": "mvsi3vpjfk455",
-      "text": "Criação de conta da 3DBGG na Nuvemshop",
-      "dueDate": "2026-10-28",
-      "list": "pending",
-      "done": true,
-      "createdAt": "2026-10-28T19:22:09.607Z",
-      "completedAt": "2026-11-23T12:31:36.225Z"
-    },
-    {
-      "id": "mvsib5j83vjam",
-      "text": "Fazer relatório da 3D e campanha da BF",
-      "dueDate": "2026-10-28",
-      "list": "pending",
-      "done": true,
-      "createdAt": "2026-10-28T19:27:48.932Z",
-      "completedAt": "2026-12-04T17:55:19.902Z"
-    },
-    {
-      "id": "mwusww0tkxqie",
-      "text": "Entrar em contato com a EG para saber dos pedidos do final de ano",
-      "dueDate": "2026-11-24",
-      "list": "progress",
-      "done": true,
-      "createdAt": "2026-11-24T14:39:53.885Z",
-      "completedAt": "2026-12-04T17:59:14.694Z"
+      "done": false,
+      "createdAt": "2026-10-23T18:53:00.938Z"
     }
   ],
   "completionHistory": {
     "brandkit.0": "2026-08-10T14:52:23.033Z",
     "diacliente3dbgg.1": "2026-09-25T19:25:43.957Z",
-    "diacliente3dbgg.0": "2026-09-25T19:25:44.400Z",
-    "diacliente3dbgg.2": "2026-11-23T12:31:39.589Z",
-    "videos.2": "2026-11-23T12:31:45.008Z",
-    "videos.3": "2026-11-23T12:31:46.248Z"
+    "diacliente3dbgg.0": "2026-09-25T19:25:44.400Z"
   },
   "dailyActivityHistory": [
     {
@@ -877,111 +872,7 @@
       "source": "Fechamento do dia",
       "date": "2026-10-23",
       "completedAt": "2026-10-23T19:39:56.044Z"
-    },
-    {
-      "text": "Envio de e-mail sobre o Halloween: Preparação e envio de e-mail com temática de Halloween com alguns produtos.\nAtualização do banner do site 3D: Atualização do banner do site com a temática de Halloween.\nAgendamento do e-mail da campanha de SMS: Configuração e agendamento do e-mail referente à campanha de SMS\nEdição de video do Hotmenu com minha voz",
-      "narrative": "Envio de e-mail sobre o Halloween: Preparação e envio de e-mail com temática de Halloween com alguns produtos.\nAtualização do banner do site 3D: Atualização do banner do site com a temática de Halloween.\nAgendamento do e-mail da campanha de SMS: Configuração e agendamento do e-mail referente à campanha de SMS\nEdição de video do Hotmenu com minha voz",
-      "bullets": [],
-      "source": "Fechamento do dia",
-      "date": "2026-10-27",
-      "completedAt": "2026-10-27T15:09:25.765Z"
-    },
-    {
-      "id": "daily:mv827460nwtau:done",
-      "text": "Agendamento dos post",
-      "source": "Painel do dia · Concluída",
-      "completedAt": "2026-10-23T18:52:45.142Z"
-    },
-    {
-      "id": "daily:mv8278ze0plaw:done",
-      "text": "Rotinas",
-      "source": "Painel do dia · Concluída",
-      "completedAt": "2026-10-23T18:52:47.282Z"
-    },
-    {
-      "id": "daily:mv8h594b884qo:done",
-      "text": "Chamados da Raissa - Missão SDR - entrega da apresentação completa e certificado com previsão de entrega dia 15/10",
-      "source": "Painel do dia · Concluída",
-      "completedAt": "2026-10-15T19:23:29.597Z"
-    },
-    {
-      "id": "daily:mvlbv53e15k77:done",
-      "text": "Pendente HOTMENU - Conferir link da bio. - Configurar os disparos. - Confirmar saldo e programação do vídeo. - Caique finalizar e validar o pagamento. - Confirmar nome e configuração do ag",
-      "source": "Painel do dia · Concluída",
-      "completedAt": "2026-10-28T19:21:33.589Z"
-    },
-    {
-      "text": "Reajuste das cadências de e-mail e WhatsApp do Hotmenu: Ajuste das cadências de comunicação por e-mail do Hotmenu, considerando o intervalo de 7 dias entre os envios, conforme o planejamento definido com Caique.\n\nReunião de Marketing: Participação em reunião com a equipe do comercial sobre alinhamento da BF\n\nOrganização dos arquivos da imersão SDR: Upload dos vídeos e das fotos da imersão do setor de SDR para o Drive da agência, utilizando a conta agencia@hotmobilecom.br, centralizando os materiais para facilitar o acesso e a utilização pela equipe.\n\nConclusão dos chamados: Emails solicitado pelo comercial sobre CDL\n\nCriação da grid de conteúdo do HOTMENU: Desenvolvimento da grid de publicações para organizar visualmente os conteúdos e estruturar o planejamento das postagens nas redes sociais.\n\nPublicação da grid e do vídeo na página do HOTMENU:  Durante a tentativa de impulsionar o vídeo, foi identificado que a conta de anúncios estava desativada devido a um débito antigo. A situação foi comunicada ao Bruno para conhecimento e providências.",
-      "narrative": "Reajuste das cadências de e-mail e WhatsApp do Hotmenu: Ajuste das cadências de comunicação por e-mail do Hotmenu, considerando o intervalo de 7 dias entre os envios, conforme o planejamento definido com Caique.\n\nReunião de Marketing: Participação em reunião com a equipe do comercial sobre alinhamento da BF\n\nOrganização dos arquivos da imersão SDR: Upload dos vídeos e das fotos da imersão do setor de SDR para o Drive da agência, utilizando a conta agencia@hotmobilecom.br, centralizando os materiais para facilitar o acesso e a utilização pela equipe.\n\nConclusão dos chamados: Emails solicitado pelo comercial sobre CDL\n\nCriação da grid de conteúdo do HOTMENU: Desenvolvimento da grid de publicações para organizar visualmente os conteúdos e estruturar o planejamento das postagens nas redes sociais.\n\nPublicação da grid e do vídeo na página do HOTMENU:  Durante a tentativa de impulsionar o vídeo, foi identificado que a conta de anúncios estava desativada devido a um débito antigo. A situação foi comunicada ao Bruno para conhecimento e providências.",
-      "bullets": [
-        "Reajuste das cadências de e-mail e WhatsApp do Hotmenu",
-        "Reunião de Marketin",
-        "Organização dos arquivos da imersão SDR:",
-        "Conclusão dos chamados",
-        "Criação e publicação do grid de conteúdo e vídeo do Hotmenu"
-      ],
-      "source": "Fechamento do dia",
-      "date": "2026-10-28",
-      "completedAt": "2026-10-28T19:26:22.395Z"
-    },
-    {
-      "text": "Recebi e analisei o dossiê da 3DBGG e comecei a executar as ações indicadas para melhorar o site, as campanhas e o relacionamento com os clientes. Foi criado um painel onde estou organizando e acompanhando todos os afazeres separadamente, incluindo catálogo, conteúdo, e-mail, mensagens, tráfego e SEO.",
-      "narrative": "Recebi e analisei o dossiê da 3DBGG e comecei a executar as ações indicadas para melhorar o site, as campanhas e o relacionamento com os clientes. Foi criado um painel onde estou organizando e acompanhando todos os afazeres separadamente, incluindo catálogo, conteúdo, e-mail, mensagens, tráfego e SEO.",
-      "bullets": [
-        "Analisei o dossiê da 3DBGG",
-        "iniciei os ajustes de cupons e catálogo e organizei uma checklist em html para acompanhar as ações concluídas e pendentes de marketing, site e tráfego.",
-        "dei uma pausa"
-      ],
-      "source": "Fechamento do dia",
-      "date": "2026-11-23",
-      "completedAt": "2026-11-23T14:53:18.230Z"
-    },
-    {
-      "text": "Criar avatar dos AGENTES da Hotmobile",
-      "narrative": "Criar avatar dos AGENTES da Hotmobile",
-      "bullets": [],
-      "source": "Fechamento do dia",
-      "date": "2026-11-23",
-      "completedAt": "2026-11-23T14:53:36.967Z"
-    },
-    {
-      "text": "automação a agente o information.md para pesquisar os últimos 7 dias de assunto sobre o hotmenu e passa para o agente de",
-      "narrative": "automação a agente o information.md para pesquisar os últimos 7 dias de assunto sobre o hotmenu e passa para o agente de",
-      "bullets": [],
-      "source": "Fechamento do dia",
-      "date": "2026-11-23",
-      "completedAt": "2026-11-23T15:17:56.263Z"
-    },
-    {
-      "text": "Agendamento post da 3dbgg e hotmenu (vídeo impulsionado) — Envio de e-mail para os leads pelo mailchimp — Conhecer a nova plataforma e fazer conexão",
-      "narrative": "",
-      "bullets": [
-        "Agendamento post da 3dbgg e hotmenu (vídeo impulsionado)",
-        "Envio de e-mail para os leads pelo mailchimp",
-        "Conhecer a nova plataforma e fazer conexão"
-      ],
-      "source": "Fechamento do dia",
-      "date": "2026-11-24",
-      "completedAt": "2026-11-24T14:39:13.525Z"
-    },
-    {
-      "text": "Criação do próximo cronograma de publicações da EG Construções. — Desenvolvimento de e-mails e card informativo comunicando o penúltimo dia da migração do Hotmenu. — Envio das campanhas de Telecom e Não Telecom. — Agendamento das publicações da semana.",
-      "narrative": "",
-      "bullets": [
-        "Criação do próximo cronograma de publicações da EG Construções.",
-        "Desenvolvimento de e-mails e card informativo comunicando o penúltimo dia da migração do Hotmenu.",
-        "Envio das campanhas de Telecom e Não Telecom.",
-        "Agendamento das publicações da semana."
-      ],
-      "source": "Fechamento do dia",
-      "date": "2026-11-30",
-      "completedAt": "2026-11-30T13:20:47.468Z"
     }
   ],
-  "todayClearedBefore": "2026-08-10T13:00:37.458Z",
-  "dailyBrief": {
-    "date": "",
-    "narrative": "",
-    "bullets": []
-  }
+  "todayClearedBefore": "2026-08-10T13:00:37.458Z"
 }
