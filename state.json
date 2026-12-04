@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "updatedAt":  "2026-12-04T18:09:36.3032939Z",
+    "updatedAt":  "2026-12-04T18:11:45.8650414Z",
     "checks":  {
                    "3dbgg.0":  true,
                    "3dbgg.1":  true,
@@ -31,8 +31,6 @@
                    "lanc.3":  true,
                    "videos.0":  true,
                    "videos.1":  true,
-                   "videos.2":  false,
-                   "videos.3":  false,
                    "brand.0":  true,
                    "brand.1":  false,
                    "brand.2":  true,
@@ -61,7 +59,9 @@
                    "feriasfabrine.3":  false,
                    "feriasfabrine.4":  false,
                    "feriasfabrine.5":  false,
-                   "diacliente3dbgg.2":  true
+                   "diacliente3dbgg.2":  true,
+                   "videos.2":  true,
+                   "videos.3":  true
                },
     "notes":  {
                   "diaamigos.1":  "10% OFF em todo o catálogo. Válido de 17 a 20/07.",
@@ -138,7 +138,9 @@
                               "brandkit.0":  "2026-08-10T14:52:23.033Z",
                               "diacliente3dbgg.1":  "2026-09-25T19:25:43.957Z",
                               "diacliente3dbgg.0":  "2026-09-25T19:25:44.400Z",
-                              "diacliente3dbgg.2":  "2026-12-04T18:09:36.2932995Z"
+                              "diacliente3dbgg.2":  "2026-12-04T18:09:36.2932995Z",
+                              "videos.2":  "2026-12-04T18:11:45.8650414Z",
+                              "videos.3":  "2026-12-04T18:11:45.8650414Z"
                           },
     "dailyActivityHistory":  [
                                  {
