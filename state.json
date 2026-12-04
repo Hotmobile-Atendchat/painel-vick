@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T18:02:03.277Z",
+  "updatedAt": "2026-12-04T18:02:33.863Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -84,8 +84,9 @@
       "text": "Nova central de ajude Hotmobile & Meta",
       "dueDate": "2026-08-10",
       "list": "pending",
-      "done": false,
-      "createdAt": "2026-08-10T12:29:45.477Z"
+      "done": true,
+      "createdAt": "2026-08-10T12:29:45.477Z",
+      "completedAt": "2026-12-04T18:02:32.173Z"
     },
     {
       "id": "mv827460nwtau",
@@ -128,8 +129,9 @@
       "text": "Pendente HOTMENU - Conferir link da bio. - Configurar os disparos. - Confirmar saldo e programação do vídeo. - Caique finalizar e validar o pagamento. - Confirmar nome e configuração do ag",
       "dueDate": "2026-10-21",
       "list": "pending",
-      "done": false,
-      "createdAt": "2026-10-23T18:53:00.938Z"
+      "done": true,
+      "createdAt": "2026-10-23T18:53:00.938Z",
+      "completedAt": "2026-12-04T18:02:33.493Z"
     }
   ],
   "completionHistory": {
