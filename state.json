@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T17:55:21.773Z",
+  "updatedAt": "2026-12-04T17:59:16.640Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -129,9 +129,9 @@
       "text": "Entrar em contato com a EG para saber dos pedidos do final de ano",
       "dueDate": "2026-11-24",
       "list": "progress",
-      "done": false,
+      "done": true,
       "createdAt": "2026-11-24T14:39:53.885Z",
-      "startedAt": "2026-11-24T14:40:01.727Z"
+      "completedAt": "2026-12-04T17:59:14.694Z"
     }
   ],
   "completionHistory": {
