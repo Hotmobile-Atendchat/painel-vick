@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T13:20:49.495Z",
+  "updatedAt": "2026-12-04T17:55:21.773Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -84,8 +84,9 @@
       "text": "Nova central de ajude Hotmobile & Meta",
       "dueDate": "2026-08-10",
       "list": "pending",
-      "done": false,
-      "createdAt": "2026-08-10T12:29:45.477Z"
+      "done": true,
+      "createdAt": "2026-08-10T12:29:45.477Z",
+      "completedAt": "2026-12-04T17:55:19.577Z"
     },
     {
       "id": "mvf7yn1x1g5ok",
@@ -119,8 +120,9 @@
       "text": "Fazer relatório da 3D e campanha da BF",
       "dueDate": "2026-10-28",
       "list": "pending",
-      "done": false,
-      "createdAt": "2026-10-28T19:27:48.932Z"
+      "done": true,
+      "createdAt": "2026-10-28T19:27:48.932Z",
+      "completedAt": "2026-12-04T17:55:19.902Z"
     },
     {
       "id": "mwusww0tkxqie",
