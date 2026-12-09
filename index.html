@@ -511,7 +511,7 @@ let curTab='all', dailyFilter='pending', allOpen=false, celebrateKey=null,attach
 
 const REMOTE_REPO='Hotmobile-Atendchat/painel-vick',REMOTE_BRANCH='main',REMOTE_FILE='state.json',REMOTE_ATTACHMENT_DIR='attachments',MAX_ATTACHMENT_SIZE=8*1024*1024;
 const REMOTE_API=`https://api.github.com/repos/${REMOTE_REPO}/contents/${REMOTE_FILE}`;
-const REMOTE_RAW=`https://raw.githubusercontent.com/${REMOTE_REPO}/${REMOTE_BRANCH}/${REMOTE_FILE}`;
+const REMOTE_RAW=`https://raw.githubusercontent.com/${REMOTE_REPO}/${REMOTE_BRANCH}/${REMOTE_FILE}`; // Leitura pública pela URL raw evita o limite da API; gravações seguem usando a API autenticada.
 let githubToken=sessionStorage.getItem('painel-vick-github-token')||'',isEditor=false,remoteSaveTimer=null,remoteSaveBusy=false,remoteSavePending=false,lastRemoteUpdate='';
 
 function stateSnapshot(){return {version:1,updatedAt:new Date().toISOString(),checks,notes,dailyTasks,completionHistory,dailyActivityHistory,todayClearedBefore,dailyBrief};}
