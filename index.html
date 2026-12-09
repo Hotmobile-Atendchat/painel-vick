@@ -153,9 +153,10 @@
   .auth-actions .primary{border-color:var(--lilac);background:var(--lilac);color:#fff}
 
   /* Meu Dia — área pessoal da Fabrine */
-  .dashboard-layout{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:20px;align-items:start}
-  .command-main{min-width:0}
-  .day-panel{position:sticky;top:12px;background:linear-gradient(155deg,#ffffff 0%,#f4eef9 100%);border:1px solid #d3c2e2;border-radius:18px;padding:20px;box-shadow:0 22px 58px rgba(65,42,84,.14),0 0 0 1px rgba(255,255,255,.7) inset;overflow:hidden}
+  .dashboard-layout{display:grid;grid-template-columns:220px minmax(0,1fr);grid-template-areas:'nav day' 'nav main';gap:18px;align-items:start}
+  .command-main{min-width:0;grid-area:main}.left-nav{grid-area:nav;position:sticky;top:12px;min-height:560px;padding:18px 12px;background:#17131e;border:1px solid #3b2b4d;border-radius:18px;box-shadow:0 22px 58px rgba(35,19,48,.2);color:#fff}.left-brand{font-size:21px;font-weight:850;color:#fff;padding:8px 10px 22px}.left-brand span{color:#bd91ff}.left-nav-links{display:grid;gap:7px}.left-nav-link{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:10px;color:#eee5fa;text-decoration:none;font-size:12.5px;font-weight:750}.left-nav-link.active{background:#c7a1ff;color:#21142e;box-shadow:0 8px 18px rgba(173,121,255,.24)}.left-nav-link:hover{background:#352544;color:#fff}.account-overview{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:0 0 18px}.account-card{position:relative;min-height:126px;padding:15px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}.account-card h3{font-size:15px;color:var(--lilac-d);margin-bottom:7px}.account-card p{font-size:11px;line-height:1.35;color:var(--muted);margin:0 0 10px}.account-card .edit-account{position:absolute;top:11px;right:11px;border:0;background:var(--panel2);color:var(--accent);border-radius:7px;padding:4px 6px;cursor:pointer}.account-card .account-progress{height:5px;border-radius:9px;background:var(--line);overflow:hidden}.account-card .account-progress span{display:block;width:50%;height:100%;background:linear-gradient(90deg,var(--lilac),var(--accent));border-radius:inherit}
+  .monthly-plan{margin-top:20px;padding:17px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}.monthly-plan-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:7px}.monthly-plan h2{font-size:17px;color:var(--lilac-d)}.monthly-plan p{margin:0;color:var(--muted);font-size:11.5px;line-height:1.45}.monthly-plan-edit{border:1px solid var(--line);border-radius:8px;background:var(--panel2);color:var(--accent);padding:5px 8px;cursor:pointer}
+  .day-panel{grid-area:day;position:relative;background:linear-gradient(155deg,#ffffff 0%,#f4eef9 100%);border:1px solid #d3c2e2;border-radius:18px;padding:20px;box-shadow:0 22px 58px rgba(65,42,84,.14),0 0 0 1px rgba(255,255,255,.7) inset;overflow:hidden}
   .day-panel::before{content:'';position:absolute;width:160px;height:160px;border-radius:50%;right:-75px;top:-95px;background:radial-gradient(circle,rgba(139,92,246,.2),rgba(139,92,246,0));pointer-events:none;animation:dayGlow 4s ease-in-out infinite}
   .day-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;position:relative}
   .day-kicker{font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);font-weight:800}
@@ -237,7 +238,8 @@
   @keyframes cardArrive{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:translateY(0) scale(1)}}
   @keyframes taskFinish{0%{background:transparent}35%{background:rgba(112,68,164,.28)}100%{background:transparent}}
   @keyframes finishLabel{0%{opacity:0;transform:translateY(7px) scale(.85)}30%{opacity:1}100%{opacity:0;transform:translateY(-16px) scale(1.04)}}
-  @media(max-width:1050px){.dashboard-layout{grid-template-columns:1fr}.day-panel{position:relative;top:auto;grid-row:1}.controls{top:0}.header-row{align-items:flex-start}.live-pill{margin-top:2px}}
+  @media(max-width:1050px){.dashboard-layout{grid-template-columns:1fr;grid-template-areas:'day' 'main'}.left-nav{display:none}.day-panel{position:relative;top:auto}.controls{top:0}.header-row{align-items:flex-start}.live-pill{margin-top:2px}}
+  @media(max-width:720px){.account-overview{grid-template-columns:1fr}}
   @media(max-width:620px){body{padding:12px 10px 42px}header{padding:17px}.header-row{display:block}.access-box{justify-content:flex-start;margin-top:13px}.activity-summary{grid-template-columns:1fr}.tabs{width:100%;overflow:auto}.tab{white-space:nowrap}.day-form-row{grid-template-columns:1fr}.overall{padding:14px}.chead{padding:12px}.cmeta{white-space:normal}}
   @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 </style>
@@ -269,7 +271,20 @@
 </section>
 
 <div class="dashboard-layout">
+<aside class="left-nav" aria-label="Navegação do painel">
+  <div class="left-brand">Vick <span>organiza</span></div>
+  <nav class="left-nav-links">
+    <a class="left-nav-link active" href="#painel-do-dia">⌂ <span>Painel do dia</span></a>
+    <a class="left-nav-link" href="#contas-demandas">▱ <span>Contas e demandas</span></a>
+    <a class="left-nav-link" href="#planejamento-mensal">▣ <span>Planejamento mensal</span></a>
+  </nav>
+</aside>
 <main class="command-main">
+<div class="account-overview" id="contas-demandas" aria-label="Contas e demandas">
+  <article class="account-card"><button class="edit-account" type="button" title="Editar demandas da EG" aria-label="Editar demandas da EG" onclick="focusAccount('EG Construções')">✎</button><h3>EG Construções</h3><p>Conteúdo, cronograma, aprovações e retornos da conta.</p><div class="account-progress"><span style="width:65%"></span></div></article>
+  <article class="account-card"><button class="edit-account" type="button" title="Editar demandas da 3DBGG" aria-label="Editar demandas da 3DBGG" onclick="focusAccount('3DBGG')">✎</button><h3>3DBGG</h3><p>Campanhas, tráfego, métricas, conteúdos e relatórios.</p><div class="account-progress"><span style="width:78%"></span></div></article>
+  <article class="account-card"><button class="edit-account" type="button" title="Editar demandas da Hotmenu" aria-label="Editar demandas da Hotmenu" onclick="focusAccount('Hotmenu')">✎</button><h3>Hotmenu</h3><p>Campanhas, conteúdos, calendário e demandas da marca.</p><div class="account-progress"><span style="width:35%"></span></div></article>
+</div>
 <div class="overall">
   <div class="top"><span class="lbl">Progresso geral</span><span class="pct" id="oPct">0%</span></div>
   <div class="obar"><span id="oBar"></span></div>
@@ -296,9 +311,13 @@
 </div>
 
 <div id="list"></div>
+<section class="monthly-plan" id="planejamento-mensal" aria-label="Planejamento mensal">
+  <div class="monthly-plan-head"><h2>Planejamento mensal</h2><button class="monthly-plan-edit" type="button" title="Editar planejamento mensal" aria-label="Editar planejamento mensal">✎</button></div>
+  <p>Organize aqui as prioridades, metas e prazos do mês. As demandas específicas permanecem dentro dos cards de EG Construções, 3DBGG e Hotmenu.</p>
+</section>
 </main>
 
-<aside class="day-panel" aria-label="Meu dia, andamento e pendências">
+<aside class="day-panel" id="painel-do-dia" aria-label="Meu dia, andamento e pendências">
   <div class="day-head">
     <div><span class="day-kicker">Painel do dia</span><h2>☀️ Meu Dia</h2></div>
     <span class="day-date" id="dayDate"></span>
@@ -752,6 +771,7 @@ function renderActivity(){
 /* ================= RENDER ================= */
 function setTab(btn){document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));btn.classList.add('active');curTab=btn.dataset.cat;render();}
 function toggleAll(){allOpen=!allOpen;DATA.forEach(d=>openState[d.key]=allOpen);saveOpen();document.getElementById('expBtn').textContent=allOpen?'recolher tudo':'expandir tudo';render();}
+function focusAccount(name){const card=[...document.querySelectorAll('#list .card')].find(item=>(item.querySelector('.cname')?.textContent||'').includes(name));if(card){if(!card.classList.contains('open'))card.querySelector('.chead').click();card.scrollIntoView({behavior:'smooth',block:'center'});}else showStatus('Nenhuma demanda cadastrada para '+name);}
 
 function render(){
   const onlyPend=document.getElementById('onlyPend').checked;
