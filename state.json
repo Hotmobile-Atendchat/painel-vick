@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T16:52:04.755Z",
+  "updatedAt": "2026-12-09T17:06:14.043Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -179,9 +179,10 @@
     {
       "id": "meeting-adriana-20261208-postsale",
       "text": "Reunião com Adriana (08/12) — Pós-venda e programação: acompanhar novos clientes após contratação; depois do planejamento com Camila, programar os disparos de e-mail do mês e as postagens automáticas dos artigos.",
-      "list": "pending",
+      "list": "progress",
       "done": false,
-      "createdAt": "2026-12-09T16:33:08.439Z"
+      "createdAt": "2026-12-09T16:33:08.439Z",
+      "startedAt": "2026-12-09T17:06:12.227Z"
     }
   ],
   "completionHistory": {
@@ -929,5 +930,10 @@
       "completedAt": "2026-10-23T19:39:56.044Z"
     }
   ],
-  "todayClearedBefore": "2026-08-10T13:00:37.458Z"
+  "todayClearedBefore": "2026-08-10T13:00:37.458Z",
+  "dailyBrief": {
+    "date": "",
+    "narrative": "",
+    "bullets": []
+  }
 }
