@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T16:49:50.030Z",
+  "updatedAt": "2026-12-09T16:52:04.755Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -142,7 +142,7 @@
     },
     {
       "id": "meeting-adriana-20261208-bot",
-      "text": "Reunião com Adriana (08/12) — alinhar com Adriana a conversa com Caíque sobre a criação de um bot para o primeiro atendimento dos leads do site; o formulário atual não está funcionando.",
+      "text": "Reunião com Adriana (08/12) — conversar com Adriana sobre a criação do bot de primeiro atendimento para leads do site, envolvendo Caíque; o formulário atual não está funcionando.",
       "dueDate": "2026-12-09",
       "list": "pending",
       "done": false,
