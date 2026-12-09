@@ -257,19 +257,6 @@
   </div>
 </header>
 
-<section class="activity-summary" aria-label="Resumo do que foi concluído">
-  <article class="activity-card">
-    <div class="activity-head"><h2 class="activity-title">✅ Feito hoje</h2><span class="activity-count" id="todayDoneCount">0</span></div>
-    <div class="activity-filter"><span class="activity-filter-title">Data entre</span><label>De <input id="todayDoneFrom" type="date" aria-label="Feito hoje: data inicial" onchange="renderActivity()" oninput="renderActivity()"></label><label>Até <input id="todayDoneTo" type="date" aria-label="Feito hoje: data final" onchange="renderActivity()" oninput="renderActivity()"></label></div>
-    <div class="activity-list" id="todayDoneList"></div>
-  </article>
-  <article class="activity-card">
-    <div class="activity-head"><h2 class="activity-title">📅 Feito na semana</h2><span class="activity-count" id="weekDoneCount">0</span></div>
-    <div class="activity-filter"><span class="activity-filter-title">Data entre</span><label>De <input id="weekDoneFrom" type="date" aria-label="Feito na semana: data inicial" onchange="renderActivity()" oninput="renderActivity()"></label><label>Até <input id="weekDoneTo" type="date" aria-label="Feito na semana: data final" onchange="renderActivity()" oninput="renderActivity()"></label></div>
-    <div class="activity-list" id="weekDoneList"></div>
-  </article>
-</section>
-
 <div class="dashboard-layout">
 <aside class="left-nav" aria-label="Navegação do painel">
   <div class="left-brand">Vick <span>organiza</span></div>
@@ -750,6 +737,7 @@ function saoPauloDateKey(value){const parts=new Intl.DateTimeFormat('en-CA',{tim
 function weekStartKey(){const today=localISODate(),date=new Date(today+'T12:00:00'),offset=(date.getDay()+6)%7;date.setDate(date.getDate()-offset);return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;}
 function activityDate(value){return new Intl.DateTimeFormat('pt-BR',{timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',year:'numeric'}).format(new Date(value));}
 function renderActivity(){
+  if(!document.getElementById('todayDoneList')||!document.getElementById('weekDoneList'))return;
   const entries=dailyActivityHistory.filter(item=>item&&item.text&&item.completedAt).map(item=>({text:item.text,narrative:item.narrative||'',bullets:Array.isArray(item.bullets)?item.bullets:[],source:item.source||'Painel do dia · Concluída',completedAt:item.completedAt}));
   DATA.forEach(d=>d.itens.forEach((it,i)=>{const k=id(d.key,i),completedAt=completionHistory[k];if(checks[k]&&completedAt)entries.push({text:it.t,source:d.nome,completedAt});}));
   dailyTasks.forEach(t=>{
@@ -890,8 +878,6 @@ async function initializePanel(){
   document.getElementById('panelDate').textContent=currentDateLabel();
   document.getElementById('dayDate').textContent=new Intl.DateTimeFormat('pt-BR',{weekday:'long',day:'2-digit',month:'short'}).format(new Date());
   document.getElementById('dayDueDate').value=localISODate();
-  document.getElementById('todayDoneFrom').value=localISODate();document.getElementById('todayDoneTo').value=localISODate();
-  document.getElementById('weekDoneFrom').value=weekStartKey();document.getElementById('weekDoneTo').value=localISODate();
   render();renderDaily();renderDailyBrief();renderActivity();
   if(location.protocol!=='file:')await loadSharedState(true);
   await restoreEditorSession();
