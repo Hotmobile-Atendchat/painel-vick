@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T18:39:56.367Z",
+  "updatedAt": "2026-12-10T18:40:04.523Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -87,60 +87,6 @@
     "hotmenu.2": "Escopo informado pela Fabrine: os módulos e o Hotmenu se tornarão produtos."
   },
   "dailyTasks": [
-    {
-      "id": "msn7l8clnicio",
-      "text": "Nova central de ajude Hotmobile & Meta",
-      "dueDate": "2026-08-10",
-      "list": "pending",
-      "done": true,
-      "createdAt": "2026-08-10T12:29:45.477Z",
-      "completedAt": "2026-12-04T18:02:32.173Z"
-    },
-    {
-      "id": "mv827460nwtau",
-      "text": "Agendamento dos post",
-      "dueDate": "2026-10-14",
-      "list": "today",
-      "done": true,
-      "createdAt": "2026-10-14T12:01:23.160Z",
-      "completedAt": "2026-10-23T18:52:45.142Z"
-    },
-    {
-      "id": "mv8278ze0plaw",
-      "text": "Rotinas",
-      "dueDate": "2026-10-14",
-      "list": "today",
-      "done": true,
-      "createdAt": "2026-10-14T12:01:29.402Z",
-      "completedAt": "2026-10-23T18:52:47.282Z"
-    },
-    {
-      "id": "mv8h594b884qo",
-      "text": "Chamados da Raissa - Missão SDR - entrega da apresentação completa e certificado com previsão de entrega dia 15/10",
-      "dueDate": "2026-10-14",
-      "list": "progress",
-      "done": true,
-      "createdAt": "2026-10-14T18:59:50.508Z",
-      "completedAt": "2026-10-15T19:23:29.597Z"
-    },
-    {
-      "id": "mvf7yn1x1g5ok",
-      "text": "Envio do card do Outubro Rosa no grupo da EG Construções, aguardando aprovação para publicação.",
-      "dueDate": "2026-10-15",
-      "list": "progress",
-      "done": true,
-      "createdAt": "2026-10-19T12:17:08.661Z",
-      "completedAt": "2026-12-04T18:02:36.709Z"
-    },
-    {
-      "id": "mvlbv53e15k77",
-      "text": "Pendente HOTMENU - Conferir link da bio. - Configurar os disparos. - Confirmar saldo e programação do vídeo. - Caique finalizar e validar o pagamento. - Confirmar nome e configuração do ag",
-      "dueDate": "2026-10-21",
-      "list": "pending",
-      "done": true,
-      "createdAt": "2026-10-23T18:53:00.938Z",
-      "completedAt": "2026-12-04T18:02:33.493Z"
-    },
     {
       "id": "5ba41b151d1847b1842b73eaaf258201",
       "text": "Hotmobile / Atendchat — revisar e aprovar rascunho do post de Instagram para o Natal pós-Black Friday. Copy e proposta visual prontas; inserir logo oficial e validar canais, funcionalidades e destino do CTA. Prazo não definido.",
@@ -946,6 +892,42 @@
       "source": "Fechamento do dia",
       "date": "2026-10-23",
       "completedAt": "2026-10-23T19:39:56.044Z"
+    },
+    {
+      "id": "daily:msn7l8clnicio:done",
+      "text": "Nova central de ajude Hotmobile & Meta",
+      "source": "Painel do dia · Concluída",
+      "completedAt": "2026-12-04T18:02:32.173Z"
+    },
+    {
+      "id": "daily:mv827460nwtau:done",
+      "text": "Agendamento dos post",
+      "source": "Painel do dia · Concluída",
+      "completedAt": "2026-10-23T18:52:45.142Z"
+    },
+    {
+      "id": "daily:mv8278ze0plaw:done",
+      "text": "Rotinas",
+      "source": "Painel do dia · Concluída",
+      "completedAt": "2026-10-23T18:52:47.282Z"
+    },
+    {
+      "id": "daily:mv8h594b884qo:done",
+      "text": "Chamados da Raissa - Missão SDR - entrega da apresentação completa e certificado com previsão de entrega dia 15/10",
+      "source": "Painel do dia · Concluída",
+      "completedAt": "2026-10-15T19:23:29.597Z"
+    },
+    {
+      "id": "daily:mvf7yn1x1g5ok:done",
+      "text": "Envio do card do Outubro Rosa no grupo da EG Construções, aguardando aprovação para publicação.",
+      "source": "Painel do dia · Concluída",
+      "completedAt": "2026-12-04T18:02:36.709Z"
+    },
+    {
+      "id": "daily:mvlbv53e15k77:done",
+      "text": "Pendente HOTMENU - Conferir link da bio. - Configurar os disparos. - Confirmar saldo e programação do vídeo. - Caique finalizar e validar o pagamento. - Confirmar nome e configuração do ag",
+      "source": "Painel do dia · Concluída",
+      "completedAt": "2026-12-04T18:02:33.493Z"
     }
   ],
   "todayClearedBefore": "2026-08-10T13:00:37.458Z",
