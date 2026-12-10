@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T18:39:40.933Z",
+  "updatedAt": "2026-12-10T18:39:56.367Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -152,9 +152,10 @@
       "id": "meeting-adriana-20261208-bot",
       "text": "Reunião com Adriana (08/12) — conversar com Adriana sobre a criação do bot de primeiro atendimento para leads do site, envolvendo Caíque; o formulário atual não está funcionando.",
       "dueDate": "2026-12-09",
-      "list": "pending",
+      "list": "progress",
       "done": false,
-      "createdAt": "2026-12-09T16:33:08.439Z"
+      "createdAt": "2026-12-09T16:33:08.439Z",
+      "startedAt": "2026-12-10T18:39:54.613Z"
     },
     {
       "id": "meeting-adriana-20261208-camila-audit",
