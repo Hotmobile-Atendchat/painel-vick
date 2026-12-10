@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T17:06:14.043Z",
+  "updatedAt": "2026-12-10T14:55:14.671Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -61,7 +61,12 @@
     "feriasfabrine.5": false,
     "diacliente3dbgg.2": true,
     "videos.2": true,
-    "videos.3": true
+    "videos.3": true,
+    "novosprod3dbgg.0": false,
+    "novosprod3dbgg.1": false,
+    "hotmenu.0": false,
+    "hotmenu.1": false,
+    "hotmenu.2": false
   },
   "notes": {
     "diaamigos.1": "10% OFF em todo o catálogo. Válido de 17 a 20/07.",
@@ -76,7 +81,10 @@
     "feriasfabrine.2": "Revisar chamados abertos, demandas pendentes, itens aguardando terceiros e tarefas paradas.",
     "feriasfabrine.3": "Pesquisar tendências, concorrentes, WhatsApp, Meta, IA, CRM, automação e oportunidades para Hotmobile, OTMO e 3DBGG. Registrar achados e oportunidades de ação.",
     "feriasfabrine.4": "Não criar novos conteúdos nem reprogramar publicações. Apenas verificar se os posts foram publicados e se os e-mails foram disparados; registrar e comunicar falhas.",
-    "feriasfabrine.5": "Encaminhar imediatamente falhas em e-mails ou publicações, queda relevante no tráfego, problemas no Merchant Center, alteração de orçamento, retorno ou problema com a EG, solicitação urgente de cliente ou situação que exija aprovação."
+    "feriasfabrine.5": "Encaminhar imediatamente falhas em e-mails ou publicações, queda relevante no tráfego, problemas no Merchant Center, alteração de orçamento, retorno ou problema com a EG, solicitação urgente de cliente ou situação que exija aprovação.",
+    "novosprod3dbgg.0": "Referência enviada pela Fabrine: https://cutefleximaker.com/",
+    "novosprod3dbgg.1": "Referência enviada pela Fabrine: https://poppinganimalmaker.com/",
+    "hotmenu.2": "Escopo informado pela Fabrine: os módulos e o Hotmenu se tornarão produtos."
   },
   "dailyTasks": [
     {
