@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:04:53.018Z",
+  "updatedAt": "2026-12-11T13:05:05.770Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -87,13 +87,6 @@
     "hotmenu.2": "Escopo informado pela Fabrine: os módulos e o Hotmenu se tornarão produtos."
   },
   "dailyTasks": [
-    {
-      "id": "5ba41b151d1847b1842b73eaaf258201",
-      "text": "Hotmobile / Atendchat — revisar e aprovar rascunho do post de Instagram para o Natal pós-Black Friday. Copy e proposta visual prontas; inserir logo oficial e validar canais, funcionalidades e destino do CTA. Prazo não definido.",
-      "list": "pending",
-      "done": false,
-      "createdAt": "2026-12-07T14:47:23.2562446Z"
-    },
     {
       "id": "meeting-adriana-20261208-bot",
       "text": "Reunião com Adriana (08/12) — conversar com Adriana sobre a criação do bot de primeiro atendimento para leads do site, envolvendo Caíque; o formulário atual não está funcionando.",
