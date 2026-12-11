@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T19:05:30.787Z",
+  "updatedAt": "2026-12-11T19:05:34.456Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -63,7 +63,7 @@
     "videos.2": true,
     "videos.3": true,
     "novosprod3dbgg.0": true,
-    "novosprod3dbgg.1": false,
+    "novosprod3dbgg.1": true,
     "hotmenu.0": false,
     "hotmenu.1": false,
     "hotmenu.2": false
@@ -161,7 +161,8 @@
     "diacliente3dbgg.2": "2026-12-04T18:09:36.2932995Z",
     "videos.2": "2026-12-04T18:11:45.8650414Z",
     "videos.3": "2026-12-04T18:11:45.8650414Z",
-    "novosprod3dbgg.0": "2026-12-11T19:05:28.811Z"
+    "novosprod3dbgg.0": "2026-12-11T19:05:28.811Z",
+    "novosprod3dbgg.1": "2026-12-11T19:05:30.853Z"
   },
   "dailyActivityHistory": [
     {
