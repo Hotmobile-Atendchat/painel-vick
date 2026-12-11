@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:15:26.096Z",
+  "updatedAt": "2026-12-11T13:33:39.433Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -144,6 +144,14 @@
       "done": false,
       "createdAt": "2026-12-10T18:39:22.013Z",
       "startedAt": "2026-12-10T18:39:39.170Z"
+    },
+    {
+      "id": "mxj11576uxweg",
+      "text": "Criar pasta no drive com arquivos zipados dos agentes",
+      "dueDate": "2026-12-10",
+      "list": "pending",
+      "done": false,
+      "createdAt": "2026-12-11T13:33:37.554Z"
     }
   ],
   "completionHistory": {
