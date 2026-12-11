@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T18:40:04.523Z",
+  "updatedAt": "2026-12-11T13:04:46.733Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -107,8 +107,9 @@
       "id": "meeting-adriana-20261208-camila-audit",
       "text": "Reunião com Adriana (08/12) — Auditoria da Camila e dossiê dos agentes: revisar prompt, funções, instruções, descrição, Skills e funcionamento no computador/Codex/GitHub; reunir processos e atribuições. Aline está auditando; aguardando os achados.",
       "list": "progress",
-      "done": false,
-      "createdAt": "2026-12-09T16:33:08.439Z"
+      "done": true,
+      "createdAt": "2026-12-09T16:33:08.439Z",
+      "completedAt": "2026-12-11T13:04:44.609Z"
     },
     {
       "id": "meeting-adriana-20261208-calendar",
