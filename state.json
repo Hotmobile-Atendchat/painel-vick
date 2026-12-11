@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:04:46.733Z",
+  "updatedAt": "2026-12-11T13:04:53.018Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -115,8 +115,9 @@
       "id": "meeting-adriana-20261208-calendar",
       "text": "Reunião com Adriana (08/12) — Calendário editorial de dezembro e início de janeiro: em andamento. Incluir e-mail e redes sociais; trabalhar os mesmos temas no LinkedIn e blog, priorizar vídeos para TikTok/YouTube e alinhar envios com Camila; conectar no Notion.",
       "list": "progress",
-      "done": false,
-      "createdAt": "2026-12-09T16:33:08.439Z"
+      "done": true,
+      "createdAt": "2026-12-09T16:33:08.439Z",
+      "completedAt": "2026-12-11T13:04:51.135Z"
     },
     {
       "id": "meeting-adriana-20261208-newsletters",
