@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:05:11.883Z",
+  "updatedAt": "2026-12-11T13:05:18.883Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -123,9 +123,10 @@
     {
       "id": "meeting-adriana-20261208-mailchimp",
       "text": "Reunião com Adriana (08/12) — Públicos e Mailchimp: separar públicos por etiquetas; extrair contatos do Hotos; abrir chamado para Bruno pedindo aumento da capacidade de contatos, explicar uso pelo Hotmenu e Hotmobile e anexar print.",
-      "list": "pending",
+      "list": "progress",
       "done": false,
-      "createdAt": "2026-12-09T16:33:08.439Z"
+      "createdAt": "2026-12-09T16:33:08.439Z",
+      "startedAt": "2026-12-11T13:05:16.574Z"
     },
     {
       "id": "meeting-adriana-20261208-postsale",
