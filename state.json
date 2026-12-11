@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T13:05:05.770Z",
+  "updatedAt": "2026-12-11T13:05:11.883Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -115,9 +115,10 @@
     {
       "id": "meeting-adriana-20261208-newsletters",
       "text": "Reunião com Adriana (08/12) — E-mail marketing: retomar newsletters quinzenais com base nos artigos; Hotmobile na linha “Fique por dentro”, Hotmenu em tom informal; definir temas de dezembro incluindo IA; programar nesta semana 2 e-mails para cada público/etiqueta.",
-      "list": "pending",
+      "list": "progress",
       "done": false,
-      "createdAt": "2026-12-09T16:33:08.439Z"
+      "createdAt": "2026-12-09T16:33:08.439Z",
+      "startedAt": "2026-12-11T13:05:10.027Z"
     },
     {
       "id": "meeting-adriana-20261208-mailchimp",
