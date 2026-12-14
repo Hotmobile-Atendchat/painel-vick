@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T13:37:22.793Z",
+  "updatedAt": "2026-12-14T13:37:43.893Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -162,6 +162,14 @@
       "done": true,
       "createdAt": "2026-12-11T23:25:39.505Z",
       "completedAt": "2026-12-11T23:25:42.572Z"
+    },
+    {
+      "id": "mxnbhxxxgivhd",
+      "text": "Organização p/ confra do final de ano",
+      "dueDate": "2026-12-14",
+      "list": "pending",
+      "done": false,
+      "createdAt": "2026-12-14T13:37:42.165Z"
     }
   ],
   "completionHistory": {
