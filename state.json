@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T13:38:10.314Z",
+  "updatedAt": "2026-12-14T13:38:13.742Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -64,7 +64,7 @@
     "videos.3": true,
     "novosprod3dbgg.0": true,
     "novosprod3dbgg.1": true,
-    "hotmenu.0": false,
+    "hotmenu.0": true,
     "hotmenu.1": false,
     "hotmenu.2": false
   },
@@ -181,7 +181,8 @@
     "videos.2": "2026-12-04T18:11:45.8650414Z",
     "videos.3": "2026-12-04T18:11:45.8650414Z",
     "novosprod3dbgg.0": "2026-12-11T19:05:28.811Z",
-    "novosprod3dbgg.1": "2026-12-11T19:05:30.853Z"
+    "novosprod3dbgg.1": "2026-12-11T19:05:30.853Z",
+    "hotmenu.0": "2026-12-14T13:38:13.391Z"
   },
   "dailyActivityHistory": [
     {
