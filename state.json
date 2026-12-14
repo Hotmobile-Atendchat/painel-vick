@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T13:37:43.893Z",
+  "updatedAt": "2026-12-14T13:37:48.380Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -141,9 +141,9 @@
       "text": "Sugestões de nome de marca para Bruno p/ modelos 3D articulados e popping animal",
       "dueDate": "2026-12-10",
       "list": "progress",
-      "done": false,
+      "done": true,
       "createdAt": "2026-12-10T18:39:22.013Z",
-      "startedAt": "2026-12-10T18:39:39.170Z"
+      "completedAt": "2026-12-14T13:37:46.668Z"
     },
     {
       "id": "mxj11576uxweg",
