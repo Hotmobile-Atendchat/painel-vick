@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:24:50.930Z",
+  "updatedAt": "2026-12-18T14:25:18.241Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -169,9 +169,9 @@
       "text": "Organização p/ confra do final de ano",
       "dueDate": "2026-12-14",
       "list": "progress",
-      "done": false,
+      "done": true,
       "createdAt": "2026-12-14T13:37:42.165Z",
-      "startedAt": "2026-12-14T13:37:56.826Z"
+      "completedAt": "2026-12-18T14:25:16.532Z"
     }
   ],
   "completionHistory": {
