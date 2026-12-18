@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T14:24:43.019Z",
+  "updatedAt": "2026-12-18T14:24:50.930Z",
   "checks": {
     "3dbgg.0": true,
     "3dbgg.1": true,
@@ -66,7 +66,8 @@
     "novosprod3dbgg.1": true,
     "hotmenu.0": true,
     "hotmenu.1": true,
-    "hotmenu.2": true
+    "hotmenu.2": true,
+    "eg.5": true
   },
   "notes": {
     "diaamigos.1": "10% OFF em todo o catálogo. Válido de 17 a 20/07.",
@@ -184,7 +185,8 @@
     "novosprod3dbgg.1": "2026-12-11T19:05:30.853Z",
     "hotmenu.2": "2026-12-18T14:24:38.728Z",
     "hotmenu.1": "2026-12-18T14:24:39.898Z",
-    "hotmenu.0": "2026-12-18T14:24:40.937Z"
+    "hotmenu.0": "2026-12-18T14:24:40.937Z",
+    "eg.5": "2026-12-18T14:24:49.162Z"
   },
   "dailyActivityHistory": [
     {
